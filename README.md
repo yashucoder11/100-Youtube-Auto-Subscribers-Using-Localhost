@@ -1,8 +1,6 @@
 # 100-Youtube-Auto-Subscribers-Using-Localhost
 100 Youtube Auto Subscribers Using Localhost Using Python
 
-# 🚀 Auto YouTube Channel Subscriber (Localhost)
-
 An automated tool to subscribe to YouTube channels using Python, Selenium, and a local Chrome debugging instance. It automatically cycles through multiple logged-in accounts and brand profiles to perform subscriptions.
 
 > ⚠️ **Disclaimer:** This information and tool are strictly for **educational purposes only**. The author is not responsible for any kind of illegal activity, Terms of Service violations, or misuse done by this tool. Use at your own risk.
